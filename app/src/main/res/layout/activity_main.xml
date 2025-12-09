@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background">
+
+    <Button
+        android:id="@+id/createEventBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create Event"
+        android:textColor="@color/app_white"
+        android:background="@color/app_green"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/joinEventBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Join Event"
+        android:textColor="@color/app_white"
+        android:background="@color/app_orange"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/viewGalleryBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Gallery"
+        android:textColor="@color/app_white"
+        android:background="@color/app_black"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/exploreBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Explore"
+        android:textColor="@color/app_white"
+        android:background="@color/app_orange"
+        android:layout_marginBottom="12dp"/>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/allicons" />
+</LinearLayout>

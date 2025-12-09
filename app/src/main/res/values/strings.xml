@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">eNatureLog2</string>
+    <string name="create_event">Create Event</string>
+    <string name="join_event">Join Event</string>
+    <string name="view_gallery">View Gallery</string>
+    <string name="explore">Explore</string>
+    <string name="enter_your_name_optional">Enter your name (optional)</string>
+</resources>

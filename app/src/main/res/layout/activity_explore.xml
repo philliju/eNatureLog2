@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:background="@color/app_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Optional user name input -->
+    <EditText
+        android:id="@+id/userNameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/enter_your_name_optional"
+        android:inputType="textPersonName"
+        android:textColor="@color/app_black"
+        android:textColorHint="@color/app_orange"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Back button -->
+    <Button
+        android:id="@+id/backBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:textColor="@color/app_white"
+        android:background="@color/app_orange"
+        android:contentDescription="Go back to main screen"/>
+
+    <!-- Take picture button -->
+    <Button
+        android:id="@+id/takePictureBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Take Picture"
+        android:textColor="@color/app_white"
+        android:background="@color/app_green"
+        android:layout_marginTop="12dp"
+        android:contentDescription="Take a picture"/>
+
+    <!-- Preview image -->
+    <ImageView
+        android:id="@+id/previewImage"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:scaleType="centerCrop"
+        android:layout_marginTop="16dp"
+        android:background="@color/app_black"
+        android:contentDescription="Preview of captured photo"/>
+</LinearLayout>

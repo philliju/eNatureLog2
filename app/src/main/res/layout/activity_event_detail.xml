@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Event detail text (required by EventDetailActivity.java) -->
+        <TextView
+            android:id="@+id/detailText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Event details will appear here"
+            android:textSize="16sp"
+            android:textColor="@color/app_black"
+            android:paddingBottom="12dp"/>
+
+        <!-- Back button -->
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textColor="@color/app_white"
+            android:background="@color/app_black"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Icon section at bottom -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="24dp">
+
+            <ImageView
+                android:id="@+id/iconCamera"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/allicons"
+                android:contentDescription="Bug Plant AnimalPrint"
+                android:layout_margin="8dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
